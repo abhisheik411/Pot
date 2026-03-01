@@ -2,15 +2,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
 
 :root {
-    --primary-color: #dc1414;
-    --primary-dark: #b8110e;
-    --secondary-color: #18258b;
-    --gray-bg: #f9f9f9;
-    --light-gray: #f5f5f5;
-    --card-bg: #fff;
-    --text-color: #1a1a1a;
-    --text-light: #666;
-    --border-color: #e0e0e0;
+    --primary-color: #2563eb;
+    --primary-dark: #1d4ed8;
+    --primary-light: #3b82f6;
+    --secondary-color: #0f172a;
+    --accent-color: #06b6d4;
+    --gray-bg: #f8fafc;
+    --light-gray: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-color: #1e293b;
+    --text-light: #64748b;
+    --border-color: #e2e8f0;
+    --gradient-primary: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    --gradient-hero: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+    --gradient-ai: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #3b82f6 100%);
 }
 
 * {
@@ -121,10 +126,11 @@ section .title::after {
 }
 
 .navbar .logo a {
-    color: var(--secondary-color);
-    font-size: 35px;
+    color: #fff;
+    font-size: 32px;
     font-weight: 700;
-    letter-spacing: -1px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .navbar .logo a span {
@@ -214,13 +220,13 @@ section .title::after {
 /* ===================== HOME SECTION ===================== */
 .home {
     display: flex;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    /* allow section to grow when skills are added */
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
     min-height: 100vh;
     color: #fff;
     background-attachment: fixed;
     font-family: 'Ubuntu', sans-serif;
     position: relative;
+    overflow: hidden;
 }
 
 .home::before {
@@ -230,7 +236,9 @@ section .title::after {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(0, 0, 0, 0.3);
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(37, 99, 235, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 40%);
 }
 
 .home .max-width {
@@ -544,7 +552,7 @@ section .title::after {
 
 /* ===================== AI TOOLS SECTION ===================== */
 #ai-tools {
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%);
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
     color: #fff;
     position: relative;
     overflow: hidden;
@@ -590,10 +598,18 @@ section .title::after {
 }
 
 .ai-tools-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    justify-content: center;
     margin-top: 50px;
+    overflow-x: auto;
+}
+
+.ai-tool-card {
+    flex: 0 0 auto;
+    width: 220px;
+    padding: 20px;
 }
 
 .ai-tool-card {
