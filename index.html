@@ -28,7 +28,7 @@
                 <li><a href="#ai-tools">AI Tools</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="https://pdflink.to/f50d460b/" download>Resume</a></li>
+<li><a href="https://drive.google.com/uc?export=download&id=1HavZO5CZIqTQVakuSIP8U9yWyPD2Pjeb">Resume Download</a></li>
             </ul>
             <!-- ✅ FIXED: renamed class from menu-btn to hamburger-btn -->
             <div class="hamburger-btn">
@@ -54,10 +54,13 @@
           <div class="skills-content">
             <div class="left">
               <div class="title-text">My skills</div>
-              <p>
-                Everyone aspires to embellish a good career in their life. Skill development is the most important part
-                of any successful career journey. Skill makes a person flexible, reliable, productive and efficient in the job prospectus and this widens the career opportunities.
-              </p>
+  <p>
+  My core strength is backend development with Java, Spring Boot, Spring Batch and
+  microservices. I work with PostgreSQL, MySQL and Redis, generate documents with
+  FreeMarker, and maintain quality through SonarQube, Postman and Swagger. I also
+  use GitHub Copilot and Cursor to speed up development, debugging and code review.
+</p>
+
             </div>
             <div class="skill-icons-container" style="flex: 1; min-width: 280px;">
               <div class="skill-icons">
@@ -130,7 +133,12 @@
                 <div class="column right">
                     <div class="text">I'm Abbas Shaik<span class="typing-2"></span></div>
                     <p>
-                        A motivated and detail-oriented Associate Software Developer with hands-on experience in developing and testing RESTful APIs and designing scalable Spring Batch jobs. Currently focused on delivering reliable and high-performance software solutions within enterprise platforms like TIPS Insurance. Passionate about creating maintainable code and improving system efficiency, I am eager to further develop my full-stack capabilities, contribute to collaborative development efforts, and drive impactful technological innovations. Seeking opportunities to grow in a dynamic environment where I can continuously enhance my skills and contribute to the success of a forward-thinking team.
+                        I'm a Java Backend Developer with 3 years of experience building RESTful APIs,
+        microservices and Spring Batch jobs for enterprise insurance platforms, including TIPS
+        and TUNE Insurance. I have worked across policy creation, renewals, claims intake,
+        endorsements and automated document delivery. I care about writing clean, maintainable
+        code and improving system reliability, and I'm looking for a role where I can solve
+        challenging backend problems and contribute to a collaborative team.
                     </p>
                 </div>
             </div>
@@ -204,6 +212,10 @@
             <h2 class="title">My Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
+                <div class="title">TUNE INSURANCE PLATFORM</div>
+                <p>Backend microservices for a Malaysian insurance client, covering Motor, Health, Travel, Personal Accident and Endorsements. Built with Spring Boot, Spring Batch, PostgreSQL, SCDF and FreeMarker.</p>
+            </div>
+                <div class="project-card">
                     <div class="title">USA LMS</div>
                     <p>I have designed my own Learning Management System (LMS) platform using HTML, CSS, JavaScript, Bootstrap, Java, Spring Boot, MySQL, and GitHub.</p>
                 </div>
@@ -238,15 +250,14 @@
             <div class="contact-content">
                 <div class="column left">
                     <div class="text">Get in Touch</div>
-                    <p>Here I'm! Collab me with your Business and I can make your business Sky rocket across all devices and platforms...</p>
-                    <div class="icons">
+<p>I'm open to backend development opportunities and collaborations. Feel free to get in touch, and let's discuss how I can contribute to your team.</p>                    <div class="icons">
                         <div class="row">
                             <i class="fas fa-map-marker-alt"></i>
                             <span>Khammam, Telangana, India</span>
                         </div>
                         <div class="row">
                             <i class="fas fa-envelope"></i>
-                            <span>abhishaik681@gmail.com</span>
+                            <span>abhisheik411@gmail.com</span>
                         </div>
                     </div>
                 </div>
@@ -308,34 +319,173 @@
     </footer>
 
     <!-- Chatbot -->
-    <div class="chatbot-container" id="chatbotContainer">
-        <div class="chatbot-header">
-            <div class="chatbot-header-content">
-                <h3>Chat with Abbas</h3>
-                <p>Ask me anything!</p>
-            </div>
-            <button class="chatbot-close" id="closeChatbot">
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
-        <div class="chatbot-messages" id="chatbotMessages">
-            <div class="chatbot-message bot-message">
-                <div class="message-content">
-                    <p>Hi there! 👋 I'm Abbas's AI assistant. Ask me about my skills, projects, experience, or anything else!</p>
-                </div>
-            </div>
-        </div>
-        <div class="chatbot-input-area">
-            <input type="text" id="chatbotInput" class="chatbot-input" placeholder="Type your message..." autocomplete="off">
-            <button class="chatbot-send" id="chatbotSend">
-                <i class="fas fa-paper-plane"></i>
-            </button>
-        </div>
-    </div>
 
-    <button class="chatbot-toggle" id="chatbotToggle">
-        <i class="fas fa-comments"></i>
-    </button>
+<!-- ===== AVATAR START: paste into your portfolio just before </body> ===== -->
+<style>
+  #av-btn, #av-box, #av-box * { box-sizing: border-box; font-family: system-ui, sans-serif; }
+  #av-btn, #av-box { position: fixed; left: 20px; z-index: 9999; }
+  #av-btn { bottom: 20px; border: 0; border-radius: 30px; padding: 14px 20px; background: #1f3a93; color: #fff; cursor: pointer; }
+  #av-box { bottom: 80px; width: min(340px, calc(100vw - 40px)); height: min(540px, calc(100vh - 100px));
+    display: none; flex-direction: column; background: #fff; color: #172033; border: 2px solid #1f3a93; border-radius: 16px; overflow: hidden; }
+  #av-box.open { display: flex; }
+  #av-top { background: #dfe6fa; text-align: center; padding: 8px; }
+  #av-face { width: 110px; height: 110px; }
+  #av-mouth { transform-origin: 60px 69px; }
+  #av-box.talking #av-mouth { animation: av-talk .28s infinite alternate; }
+  .av-eye { transform-origin: center 49px; animation: av-blink 4s infinite; }
+  @keyframes av-talk { from { transform: scaleY(.3); } to { transform: scaleY(1.4); } }
+  @keyframes av-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+  #av-log { flex: 1; overflow-y: auto; padding: 10px; font-size: 14px; line-height: 1.5; }
+  #av-log p { margin: 0 0 8px; padding: 8px 10px; border-radius: 10px; background: #eef1fa; }
+  #av-log p.me { background: #1f3a93; color: #fff; margin-left: 40px; }
+  #av-bar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+  #av-box button { border: 1px solid #1f3a93; background: #fff; color: #1f3a93; border-radius: 8px; padding: 6px 9px; cursor: pointer; }
+  #av-form { display: flex; gap: 6px; padding: 0 8px 8px; }
+  #av-in { flex: 1; min-width: 0; padding: 8px; border: 1px solid #bbc3dd; border-radius: 8px; }
+  #av-btn { display: flex; align-items: center; gap: 10px; font-weight: 600; padding: 12px 20px;
+    background: linear-gradient(135deg, #1f3a93, #6a3fc4); animation: av-pulse 2s infinite; }
+  @keyframes av-pulse { 0% { box-shadow: 0 0 0 0 rgba(106,63,196,.6); } 100% { box-shadow: 0 0 0 14px rgba(106,63,196,0); } }
+  @media (prefers-reduced-motion: reduce) { #av-btn, .av-eye, #av-box.talking #av-mouth { animation: none; } }
+</style>
+
+<button id="av-btn" type="button" aria-label="Talk to Abbas">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 8 0 0 1-13 7l-5 2 2-5A8 8 0 1 1 21 12Z"/><path d="M8 11v2M12 8v8M16 10v4"/></svg>
+  <span>Talk to Abbas</span>
+</button>
+<div id="av-box" role="dialog" aria-label="Talk to Abbas">
+  <div id="av-top">
+    <svg id="av-face" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><clipPath id="av-clip"><circle cx="60" cy="60" r="58"/></clipPath></defs>
+      <g clip-path="url(#av-clip)">
+        <rect width="120" height="120" fill="#c5d3f5"/>
+        <path d="M12 120Q16 88 45 84H75Q104 88 108 120Z" fill="#1d2a4d"/>
+        <path d="M45 84L60 116L75 84Z" fill="#fff"/>
+        <path d="M57 89H63L66 109L60 116L54 109Z" fill="#9b2335"/>
+        <path d="M50 66H70V86L60 93L50 86Z" fill="#b87d58"/>
+        <ellipse cx="33" cy="51" rx="5" ry="8" fill="#c98e66"/><ellipse cx="87" cy="51" rx="5" ry="8" fill="#c98e66"/>
+        <path d="M34 42Q36 20 60 20Q84 20 86 42V54Q84 80 60 82Q36 80 34 54Z" fill="#c98e66"/>
+        <path d="M33 48Q27 14 58 13Q92 9 87 48Q84 32 73 29Q58 38 40 31Q35 36 33 48Z" fill="#1c1410"/>
+        <path d="M41 42Q47 39 53 42M67 42Q73 39 79 42" stroke="#1c1410" stroke-width="2.5" fill="none"/>
+        <circle class="av-eye" cx="47" cy="49" r="3" fill="#1c1410"/><circle class="av-eye" cx="73" cy="49" r="3" fill="#1c1410"/>
+        <path d="M60 50L57 60H62" stroke="#9c6644" stroke-width="2" fill="none"/>
+        <ellipse id="av-mouth" cx="60" cy="69" rx="9" ry="3" fill="#7a2e2e"/>
+      </g>
+    </svg>
+    <div><button id="av-voice" type="button">Voice: on</button></div>
+  </div>
+  <div id="av-log" aria-live="polite"></div>
+  <div id="av-bar"></div>
+  <form id="av-form">
+    <input id="av-in" placeholder="Ask me a question" aria-label="Your question" autocomplete="off">
+    <button id="av-mic" type="button" aria-label="Speak your question">🎤</button>
+    <button>Send</button>
+  </form>
+</div>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const synth = window.speechSynthesis;
+  let voiceOn = true, greeted = false;
+
+  // [button label, keywords, answer] - add more rows to cover more questions
+  const qa = [
+    ["Introduce", /intro|who|yourself|name|hello|\bhi\b|hey/i, "Hi, I'm Abbas Shaik, a Java Backend Developer with 3 years of experience. " +
+  "From May 2023 to April 2026, I worked at SEROLE Technologies, building REST APIs and Spring Batch jobs for insurance platforms. " +
+  "My skills include Java, Spring Boot, microservices, PostgreSQL, MySQL, Redis, FreeMarker, Kubernetes and SonarQube. " +
+  "My main project is the TUNE Insurance Platform backend for a Malaysian client, covering Motor, Health, Travel, Personal Accident and Endorsements. " +
+  "I hold a Bachelor of Technology in Mechanical Engineering, completed in 2021, and I went through the EduBridge Java Full Stack program."],
+    ["Experience", /about|experience|work|career|serole|company/i, "I worked at SEROLE Technologies from May 2023 to April 2026, building REST APIs and batch jobs for insurance platforms."],
+    ["Skills", /skill|tech|stack|java|spring|database|tool/i, "I work with Java, Spring Boot, Spring Batch, PostgreSQL, MySQL, Redis, FreeMarker, Kubernetes and SonarQube."],
+    ["Projects", /project|tune|insurance|lms|soulmate/i, "My main project is the TUNE Insurance Platform backend. I also built USA LMS and Soulmate."],
+    ["Education", /educat|study|degree|college|certif/i, "I have a Bachelor of Technology in Mechanical Engineering and completed the EduBridge Java Full Stack program."],
+    ["Strengths", /strength|why|hire you|best/i, "I focus on clean, maintainable code, following SOLID principles and testing APIs thoroughly."],
+    ["Contact", /contact|e-?mail|reach|job/i, "I'm open to backend roles. Email me at abhisheik411@gmail.com."]
+  ];
+
+  const stop = () => { if (synth) synth.cancel(); $("av-box").classList.remove("talking"); };
+
+  function add(text, me) {
+    const p = document.createElement("p");
+    if (me) p.className = "me";
+    p.textContent = text;
+    $("av-log").appendChild(p);
+    $("av-log").scrollTop = $("av-log").scrollHeight;
+  }
+
+  function reply(text) {
+    add(text);
+    if (!voiceOn || !synth) return;
+    stop();
+    const u = new SpeechSynthesisUtterance(text);
+    const voices = synth.getVoices();
+    const names = [/Prabhat/i, /Ravi/i, /Google UK English Male/i, /Daniel/i, /David|Mark/i];
+    const pick = names.map(n => voices.find(v => n.test(v.name) && v.lang.startsWith("en"))).find(Boolean);
+    if (pick) u.voice = pick;
+    u.lang = pick ? pick.lang : "en-IN";
+    u.rate = 1;
+    u.pitch = 0.95;
+    u.onstart = () => $("av-box").classList.add("talking");
+    u.onend = u.onerror = () => $("av-box").classList.remove("talking");
+    synth.speak(u);
+  }
+
+  function ask(q) {
+    add(q, true);
+    const hit = qa.find(r => r[0] === q) || qa.slice().reverse().find(r => r[1].test(q));
+    reply(hit ? hit[2] : "I don't have an answer for that yet. Please email me at abhisheik411@gmail.com.");
+  }
+
+  qa.forEach(r => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = r[0];
+    b.onclick = () => ask(r[0]);
+    $("av-bar").appendChild(b);
+  });
+
+  $("av-btn").onclick = () => {
+    const open = $("av-box").classList.toggle("open");
+    if (!open) stop();
+    else if (!greeted) { greeted = true; reply("Hi, I'm Abbas Shaik's virtual avatar. How can I help you?"); }
+  };
+  $("av-voice").onclick = () => {
+    voiceOn = !voiceOn;
+    $("av-voice").textContent = "Voice: " + (voiceOn ? "on" : "off");
+    if (!voiceOn) stop();
+  };
+  $("av-form").onsubmit = e => {
+    e.preventDefault();
+    const q = $("av-in").value.trim();
+    if (q) ask(q);
+    $("av-in").value = "";
+  };
+
+  const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Rec) $("av-mic").hidden = true;
+  else $("av-mic").onclick = () => {
+    stop();
+    const r = new Rec();
+    r.lang = "en-IN";
+    r.onresult = e => ask(e.results[0][0].transcript);
+    r.onstart = () => add("Listening... please speak now.");
+    r.onerror = e => {
+      const why = {
+        "not-allowed": "Microphone permission is blocked. Allow it in your browser settings.",
+        "service-not-allowed": "This browser does not allow speech recognition.",
+        "audio-capture": "No microphone was found.",
+        "no-speech": "I didn't hear anything. Please try again.",
+        "network": "Speech recognition could not connect. Check your internet or try Chrome."
+      };
+      add(why[e.error] || "Mic error: " + e.error);
+    };
+    r.start();
+  };
+})();
+</script>
+<!-- ===== AVATAR END ===== -->
+
+
 
     <script src="script.js"></script>
 </body>
